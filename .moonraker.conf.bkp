@@ -99,3 +99,12 @@ path = /home/pi/fluidd-config
 primary_branch = master
 type = git_repo
 
+[update_manager klipper-common]
+type = git_repo
+channel = dev
+path = ~/printer_data/config/common
+origin = https://github.com/EricZimmerman/klipper-common.git
+primary_branch = main
+is_system_service = False
+managed_services = klipper
+
