@@ -1,9 +1,9 @@
 [autotune_tmc stepper_x]
-motor: omc-14hs20-1504s
+motor: ldo-35sth52-2004ah(S35)  # LDO 35STH52-2004AH (S35), since the r3 rebuild 2026-12; was omc-14hs20-1504s
 sgt: 1
 
 [autotune_tmc stepper_y]
-motor: omc-14hs20-1504s
+motor: ldo-35sth52-2004ah(S35)  # LDO 35STH52-2004AH (S35), since the r3 rebuild 2026-12; was omc-14hs20-1504s
 sgt: 1
 
 [autotune_tmc stepper_z]
